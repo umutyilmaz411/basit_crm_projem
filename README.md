@@ -1,0 +1,1 @@
+# basit_crm_projem
